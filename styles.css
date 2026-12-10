@@ -126,3 +126,78 @@ footer > a:last-child { font-size: 9px; font-weight: 700; letter-spacing: 1px; }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+/* Basilica Cistern page */
+.cistern-header nav a:first-of-type { color: var(--orange); }
+.cistern-hero {
+  min-height: 620px;
+  height: min(700px, calc(100vh - 86px));
+  position: relative;
+  display: flex;
+  align-items: end;
+  color: white;
+  background: #2b4038 url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Istanbul_-_Basilica_Cistern_-_01.JPG?width=2200") center 48% / cover no-repeat;
+}
+.cistern-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(21,42,35,.82), rgba(21,42,35,.12) 75%), linear-gradient(0deg, rgba(21,42,35,.55), transparent 55%); }
+.cistern-hero-content { position: relative; width: min(820px, 87.5%); margin: 0 auto 74px; }
+.cistern-hero h1 { max-width: 760px; margin: 0 0 22px; }
+.cistern-hero-copy { max-width: 520px; margin: 0; color: rgba(255,255,255,.88); line-height: 1.8; }
+.cistern-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #dde0d5;
+  border-bottom: 1px solid #dde0d5;
+  margin: 0 auto;
+  padding: 28px 0;
+}
+.cistern-facts div { padding: 8px 28px; border-right: 1px solid #dde0d5; }
+.cistern-facts div:first-child { padding-left: 0; }
+.cistern-facts div:last-child { border-right: 0; }
+.cistern-facts strong { display: block; margin-bottom: 5px; font-family: var(--serif); font-size: 29px; font-weight: 400; }
+.cistern-facts span { color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: 1.3px; }
+.cistern-story { display: grid; grid-template-columns: .85fr 1.15fr; gap: 10%; padding-top: 120px; padding-bottom: 120px; }
+.cistern-story h2 { margin-bottom: 0; }
+.cistern-story h2 em { color: var(--orange); }
+.story-copy { max-width: 590px; }
+.story-copy p { color: var(--muted); font-size: 15px; line-height: 1.9; }
+.story-copy p:first-child { color: var(--ink); font-size: 18px; }
+.cistern-gallery { padding-bottom: 120px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 210px; gap: 18px; }
+.gallery-item { position: relative; overflow: hidden; background: #b5baae; }
+.gallery-item img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .5s ease; }
+.gallery-item:hover img { transform: scale(1.025); }
+.gallery-item span { position: absolute; left: 16px; bottom: 14px; max-width: calc(100% - 32px); color: white; font-size: 9px; font-weight: 700; letter-spacing: 1.1px; text-shadow: 0 1px 6px rgba(0,0,0,.65); }
+.gallery-large { grid-column: span 7; grid-row: span 2; }
+.gallery-tall { grid-column: span 5; grid-row: span 2; }
+.gallery-wide { grid-column: span 5; }
+.gallery-small { grid-column: span 3; }
+.cistern-details { display: grid; grid-template-columns: 1fr 1fr; background: #273f35; color: white; }
+.cistern-details-image { min-height: 520px; background: #77877e url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Head_of_Medusa,_Basilica_Cistern,_Constantinople_01.jpg?width=1200") center / cover no-repeat; }
+.cistern-details-content { align-self: center; padding: 70px 12%; }
+.cistern-details h2 { margin-bottom: 20px; }
+.cistern-details h2 em { color: #e5a487; }
+.cistern-details-content > p { max-width: 480px; color: #d3ddd5; line-height: 1.9; }
+.detail-list { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.22); }
+.detail-list div { display: grid; grid-template-columns: 92px 1fr; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.22); font-size: 12px; }
+.detail-list strong { color: #e5a487; font-size: 9px; letter-spacing: 1px; }
+
+@media (max-width: 750px) {
+  .cistern-header nav { overflow-x: auto; justify-content: flex-start; }
+  .cistern-header nav a { white-space: nowrap; }
+  .cistern-hero { height: 620px; min-height: 0; }
+  .cistern-hero-content { margin-bottom: 48px; }
+  .cistern-facts { grid-template-columns: 1fr 1fr; }
+  .cistern-facts div { border-bottom: 1px solid #dde0d5; }
+  .cistern-facts div:nth-child(2) { border-right: 0; }
+  .cistern-facts div:nth-child(3), .cistern-facts div:nth-child(4) { border-bottom: 0; }
+  .cistern-facts div:nth-child(3) { padding-left: 0; }
+  .cistern-story { grid-template-columns: 1fr; gap: 28px; padding-top: 80px; padding-bottom: 80px; }
+  .cistern-gallery { padding-bottom: 80px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 190px; }
+  .gallery-large, .gallery-tall { grid-column: span 2; grid-row: span 1; }
+  .gallery-wide { grid-column: span 2; }
+  .gallery-small { grid-column: span 1; }
+  .cistern-details { grid-template-columns: 1fr; }
+  .cistern-details-image { min-height: 360px; }
+  .cistern-details-content { padding: 65px 6.25%; }
+}
