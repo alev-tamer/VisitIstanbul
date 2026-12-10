@@ -77,8 +77,8 @@ h2 { font-size: clamp(38px, 4.1vw, 58px); letter-spacing: -1.8px; line-height: 1
 .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .card-image { height: 330px; position: relative; background-color: #b7b2a1; background-position: center; background-size: cover; }
 .card-image-one { background-image: linear-gradient(0deg, rgba(26,38,33,.3), transparent 45%), url("https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=900&q=80"); }
-.card-image-two { background-image: linear-gradient(0deg, rgba(26,38,33,.3), transparent 45%), url("https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=900&q=80"); }
-.card-image-three { background-image: linear-gradient(0deg, rgba(26,38,33,.3), transparent 45%), url("https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=80"); }
+.card-image-two { background-image: linear-gradient(0deg, rgba(26,38,33,.3), transparent 45%), url("https://images.unsplash.com/photo-1636537511494-c3e558e0702b?auto=format&fit=crop&w=900&q=80"); }
+.card-image-three { background-image: linear-gradient(0deg, rgba(26,38,33,.3), transparent 45%), url("https://images.unsplash.com/photo-1582631608254-f75fdf938e19?auto=format&fit=crop&w=900&q=80"); }
 .card-number { position: absolute; bottom: 20px; left: 20px; color: white; font-size: 9px; font-weight: 700; letter-spacing: 1.4px; }
 .card-meta { display: flex; justify-content: space-between; margin: 22px 0 12px; color: var(--orange); font-size: 9px; font-weight: 700; letter-spacing: 1.2px; }
 .card-meta span:last-child { color: #a7aaa1; }
@@ -86,7 +86,7 @@ h2 { font-size: clamp(38px, 4.1vw, 58px); letter-spacing: -1.8px; line-height: 1
 .place-card p { max-width: 330px; margin-bottom: 0; }
 
 .experience { display: grid; grid-template-columns: 1fr 1fr; min-height: 580px; background: #273f35; color: white; }
-.experience-image { min-height: 480px; background: #77877e url("https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&w=1200&q=85") center / cover no-repeat; }
+.experience-image { min-height: 480px; background: #77877e url("https://images.unsplash.com/photo-1589561454226-796a8aa89b05?auto=format&fit=crop&w=1200&q=85") center / cover no-repeat; }
 .experience-content { align-self: center; max-width: 650px; padding: 80px 12%; }
 .experience h2 { margin-bottom: 24px; }
 .experience h2 em { color: #e5a487; }
